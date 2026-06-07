@@ -1,0 +1,277 @@
+body {
+    font-family: Verdana, Arial;
+    background: #e6e6e6;
+}
+
+.container {
+    width: 1100px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    color: #0b3c6f;
+}
+
+h2 {
+    
+    padding: 6px;
+    margin-top: 30px;
+}
+h3 {
+    text-align: center;
+}
+
+
+.climate {
+    background: #6699ff;
+    color: white;
+}
+
+.demo {
+    background: #ff33d3;
+}
+
+
+
+.info {
+    float: right;
+    width: 320px;
+    border-collapse: collapse;
+    background: #eef2f7;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.info td,
+.info th {
+    border: 1px solid #888;
+    padding: 6px;
+}
+
+.center {
+    text-align: center;
+}
+
+.history {
+    background: #ff6666;
+    color: white;
+    clear: both;
+}
+
+.small {
+    font-size: 11px;
+}
+
+
+.menu {
+    border: 2px solid #555;
+    background: #f0f4fa;
+    width: 300px;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.menu td {
+    padding: 10px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    float: left;
+    margin: 10px 15px 10px 0;
+}
+
+.photo {
+    float: left;
+    width: 140px;
+    margin: 0 20px 15px 0;
+    text-align: center;
+}
+
+.photo img {
+    width: 100%;
+    border: 1px solid #888;
+    display: block;
+}
+
+.photo figcaption {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.geo {
+    background: #66cc66;
+    color: white;
+    clear: both;
+}
+
+
+.climate-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.climate-table td,
+.climate-table th {
+    border: 1px solid #444;
+    padding: 6px;
+    text-align: center;
+}
+
+
+.hot1 {
+    background: #ffcc66;
+}
+
+.hot2 {
+    background: #ffbb55;
+}
+
+.hot3 {
+    background: #ffaa33;
+}
+
+.hot4 {
+    background: #ff9933;
+}
+
+.hot5 {
+    background: #ff8822;
+}
+
+.hot6 {
+    background: #ff7711;
+}
+
+.hot7 {
+    background: #ff5500;
+}
+
+.warm1 {
+    background: #ffe599;
+}
+
+.warm2 {
+    background: #ffd966;
+}
+
+.warm3 {
+    background: #ffcc33;
+}
+
+.warm4 {
+    background: #ffbf00;
+}
+
+.warm5 {
+    background: #ffb000;
+}
+
+.warm6 {
+    background: #ffa000;
+}
+
+.mid1 {
+    background: #ffffcc;
+}
+
+.mid2 {
+    background: #fff2a8;
+}
+
+.mid3 {
+    background: #ffe680;
+}
+
+.mid4 {
+    background: #ffd24d;
+}
+
+.mid5 {
+    background: #ffbf33;
+}
+
+.mid6 {
+    background: #ffad1f;
+}
+
+.cool1 {
+    background: #ccffcc;
+}
+
+.cool2 {
+    background: #bbffbb;
+}
+
+.cool3 {
+    background: #aaffaa;
+}
+
+.cool4 {
+    background: #99ff99;
+}
+
+.cool5 {
+    background: #88ff88;
+}
+
+
+.population {
+    float: right;
+    width: 320px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.population th,
+.population td {
+    border: 1px solid #555;
+    padding: 5px;
+    text-align: center;
+}
+
+.population .title th {
+    background: #b7d7b0;
+    font-size: 16px;
+}
+
+.population .head th {
+    background: #dcdcdc;
+}
+
+.source {
+    font-style: italic;
+    font-size: 13px;
+}
+
+.admin {
+    background: #cc99ff;
+    color: white;
+    clear: both;
+}
+.photo1 {
+    background: #999898;
+    gap: 15px;
+    padding: 15px ;
+    display: flex;
+}
+.photo1 img {
+    width: 100%;
+    height: auto;
+    float: none;
+    display: block;
+}
+.photo1 p {
+    margin-top: 5px;
+}
+.item {
+    border: solid#444;
+    text-align: center;
+}
